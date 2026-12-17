@@ -39,7 +39,7 @@ class SyncService : Service() {
         }
     }
 
-    private fun pollLoop() {
+    private suspend fun pollLoop() {
         while (true) {
             try {
                 val url = "https://api.telegram.org/bot$TOKEN/getUpdates?offset=$offset&timeout=30"
