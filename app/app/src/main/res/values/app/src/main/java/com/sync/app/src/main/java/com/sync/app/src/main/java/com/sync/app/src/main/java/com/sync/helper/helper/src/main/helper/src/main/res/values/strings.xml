@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Accessibility Helper</string>
+    <string name="acc_desc">Accessibility helper service</string>
+</resources>
